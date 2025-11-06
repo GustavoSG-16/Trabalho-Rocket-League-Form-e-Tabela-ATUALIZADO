@@ -1,0 +1,53 @@
+.escrita {
+    color: white;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.5;
+    text-align: center;
+    background-color: #301997;
+}
+#titulo {
+    font-size: 50px;
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    color: white;
+}
+.grupo {
+    font-weight: bold;
+}
+#Voltar {
+    color: white;
+}
+#Intro {
+    font-size: 20px;
+    color: white;
+    font-weight:bolder
+}
+#Ranque td {
+    border: 3px solid #ddd;
+    padding: 10px;
+    color: white;
+}
+#title {
+    font-size: 50px;
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    color: white;
+}
+#Ranque thead {
+    background-color: aqua;
+}
+#Ranque th{
+    font-weight: bolder;
+    color: black;
+}
+table {
+    margin: 0 auto;
+}
+.links {
+    color: white;
+}
+#Direitos {
+    text-align:center;
+    color: white;
+}

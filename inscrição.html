@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" type="image/x-icon" href="Imagens/Logo Rocket League.png">
+    <title>Inscrição Clube HyperDash</title>
+    <link rel="stylesheet" href="Estile.css">
+</head>
+<body>
+    <p id="titulo">INSCRIÇÃO CLUBE HyperDash</p>
+    <p id="Intro">Entre para nossa comunidade de jogadores!!</p>
+    <p class="escrita">Quer fazer parte da comunidade de jogadores apaixonados por Rocket League?  
+    Junte-se ao <b>Clube HyperDash</b> e compartilhe suas jogadas, evolua com outros players e participe de eventos exclusivos em nosso clube!</p>  
+    <hr>
+    <div id="container">
+        <form action="teste.php" method="get">
+            <div class="grupo">
+                <p>
+                <label class="escrita" for="nome">Usuário</label>
+                <br>
+                <input type="text" placeholder="Digite seu usuário no RL" name='nome'>
+                </p>
+            </div>
+            <div class="grupo">
+                <p>
+                <label class="escrita" for="apelido">Apelido</label>
+                <br>
+                <input type="text" placeholder="Como gosta de ser chamado" name='apelido'>
+                </p>
+            </div>
+            <div class="grupo">
+                <p>
+                <label class="escrita" for="idade">Idade</label>
+                <br>
+                <input type="number" placeholder="Idade" name='idade'>
+                </p>
+            </div>
+            <div class="grupo">
+                <p>
+                <label class="escrita" for="plataforma">Plataforma preferida</label>
+                <br>
+                <select name="plataform">
+                    <option value="PE">PC</option>
+                    <option value="PS4">PS4</option>
+                    <option value="PS5">PS5</option>
+                    <option value="XB">Xbox</option>
+                    <option value="SW">Switch</option>
+                    
+                </select>
+                </p>
+            </div>
+            <div class="grupo">
+                <p>
+                <label class="escrita" for="modo">Modo favorito</label>
+                <br>
+                <select name="mode">
+                    <option value="1v1">1v1</option>
+                    <option value="2v2">2v2</option>
+                    <option value="3v3">3v3</option>
+                    <option value="4v4">4v4</option>
+                    <option value="HP">Hoops (Basquete)</option>
+                    <option value="DP">Dropshot</option>
+                    <option value="RR">Rumble</option>
+                    <option value="SN">Snow Day (Hóquei)</option>
+                </select>
+                </p>
+            </div>
+            <div class="grupo">
+                <p>
+                <label class="escrita" for="ranque">Ranque atual</label>
+                <br>
+                <select name="rank">
+                    <option value="BR">Bronze</option>
+                    <option value="PR">Prata</option>
+                    <option value="AU">Ouro</option>
+                    <option value="PL">Platina</option>
+                    <option value="DIMA">Diamante</option>
+                    <option value="CH">Campeão</option>
+                    <option value="GC">Grande Campeão</option>
+                    <option value="SSL">SSL</option>
+                </select>
+                </p>
+            </div>
+            <div class="grupo">
+                <p>
+                <label class="escrita" for="carro">Carro Favorito</label>
+                <br>
+                <input type="text" placeholder="Octane, Fennec, etc..." name='carro'>
+                </p>
+            </div>
+            <div class="grupo">
+                <p class="escrita">Deseja Participar de torneios?</p>
+                <input type="radio" id="S" name="Torneios">
+                <label class="escrita" for="S">Sim</label>
+                <input type="radio" id="N" name="Torneios">
+                <label class="escrita" for="N">Não</label>
+            </div>
+            <hr>
+            <div class="grupo">
+                <p class="escrita">Observações</p>
+                <textarea placeholder="Escreva Observações" rows="10" cols="25"></textarea>
+            </div>
+            <div class="grupo">
+                <div id="botao">
+                    <input type="submit" name="Enviar" Value="Enviar">
+                    <input type="reset" name="Limpar" Value="Limpar">
+                </div>
+            </div>
+        </form>
+    </div>
+    <a href="index.html" id="Voltar">Voltar à página inicial</a>
+    <p id="Direitos">Feito por Gustavo Gonçalves - Primeiro ano técnico em informática</p>
+</body>
+</html>
